@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision
+ultralytics
+opencv-python
+pandas
+matplotlib
+tqdm
+pillow
+pyyaml
